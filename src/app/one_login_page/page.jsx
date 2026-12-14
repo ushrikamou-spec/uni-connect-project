@@ -1,7 +1,14 @@
+<<<<<<< HEAD
 
 "use client";
 
 import { useState } from "react";
+=======
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+>>>>>>> 29936f9f84870109b3c6daf581119ec22af8686e
 import "./login.css";
 
 export default function OneLoginPage() {
@@ -19,7 +26,11 @@ export default function OneLoginPage() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+<<<<<<< HEAD
           email: form.get("email"),
+=======
+          identifier: form.get("identifier"), // Email অথবা University ID দুটোই নেবে
+>>>>>>> 29936f9f84870109b3c6daf581119ec22af8686e
           password: form.get("password"),
         }),
       });
@@ -48,11 +59,16 @@ export default function OneLoginPage() {
           <h1 id="login-title">Login to UniConnect</h1>
 
           <p className="login-subtitle">
+<<<<<<< HEAD
             Enter your details to continue to your university community.
+=======
+            Enter your University ID or Email to continue to your community.
+>>>>>>> 29936f9f84870109b3c6daf581119ec22af8686e
           </p>
 
           <form onSubmit={handleSubmit}>
             <div className="login-field">
+<<<<<<< HEAD
               <label htmlFor="email">Email</label>
               <input
                 id="email"
@@ -60,6 +76,15 @@ export default function OneLoginPage() {
                 type="email"
                 autoComplete="email"
                 placeholder="you@example.com"
+=======
+              <label htmlFor="identifier">University ID or Email</label>
+              <input
+                id="identifier"
+                name="identifier"
+                type="text"
+                autoComplete="username"
+                placeholder="e.g., 2222587042 or you@example.com"
+>>>>>>> 29936f9f84870109b3c6daf581119ec22af8686e
                 required
               />
             </div>
@@ -84,6 +109,16 @@ export default function OneLoginPage() {
               {message}
             </p>
           </form>
+<<<<<<< HEAD
+=======
+
+          <p style={{ textAlign: "center", marginTop: "1rem", fontSize: "0.9rem" }}>
+            Don&apos;t have an account?{" "}
+            <Link href="/signup_page" style={{ color: "#2563eb", fontWeight: 600 }}>
+              Sign up here
+            </Link>
+          </p>
+>>>>>>> 29936f9f84870109b3c6daf581119ec22af8686e
         </section>
       </main>
     </>
